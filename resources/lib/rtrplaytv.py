@@ -5,8 +5,8 @@
 #
 # plugin.video.rtrplaytv is free software: you can redistribute it and/or
 # modify it under the terms of the GNU General Public License as published by
-# the Free Software Foundation, either vertron 3 of the License, or
-# (at your option) any later vertron.
+# the Free Software Foundation, either version 3 of the License, or
+# (at your option) any later version.
 #
 # plugin.video.rtrplaytv is distributed in the hope that it will be useful,
 # but WITHOUT ANY WARRANTY; without even the implied warranty of
@@ -35,7 +35,7 @@ import srgssr
 ADDON_ID = "plugin.video.rtrplaytv"
 REAL_SETTINGS = xbmcaddon.Addon(id=ADDON_ID)
 ADDON_NAME = REAL_SETTINGS.getAddonInfo("name")
-ADDON_VERTRON = REAL_SETTINGS.getAddonInfo("vertron")
+ADDON_VERSION = REAL_SETTINGS.getAddonInfo("version")
 DEBUG = REAL_SETTINGS.getSettingBool("Enable_Debugging")
 CONTENT_TYPE = "videos"
 
@@ -261,7 +261,7 @@ def log(msg, level=xbmc.LOGDEBUG):
     if DEBUG:
         if level == xbmc.LOGERROR:
             msg += " ," + traceback.format_exc()
-    xbmc.log(ADDON_ID + "-" + ADDON_VERTRON + "-" + msg, level)
+    xbmc.log(ADDON_ID + "-" + ADDON_VERSION + "-" + msg, level)
 
 
 def get_params():
@@ -310,7 +310,14 @@ def run():
             "Search",
             "RTR_YouTube",
         ]
-        RTRPlayTV().menu_builder.build_main_menu(identifiers)
+        rtr = RTRPlayTV()
+        rtr.menu_builder.build_main_menu(identifiers)
+
+        # Append Direct TV to the main menu
+        tv_list_item = xbmcgui.ListItem(label=rtr.plugin_language(30072))
+        tv_list_item.setArt({"icon": rtr.icon})
+        tv_url = rtr.build_url(mode=90)
+        xbmcplugin.addDirectoryItem(int(sys.argv[1]), tv_url, tv_list_item, isFolder=True)
     elif mode == 10:
         RTRPlayTV().menu_builder.build_all_shows_menu()
     elif mode == 11:
