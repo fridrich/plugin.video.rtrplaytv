@@ -24,9 +24,9 @@
     <language>it</language>
     <platform>all</platform>
     <license>GPL-3.0-or-later</license>
-    <forum>https://github.com/goggle/plugin.video.rtrplaytv/discussions</forum>
+    <forum>https://github.com/fridrich/plugin.video.rtrplaytv/discussions</forum>
     <website>https://www.rtr.ch/play/tv</website>
-    <source>https://github.com/goggle/plugin.video.rtrplaytv</source>
+    <source>https://github.com/fridrich/plugin.video.rtrplaytv</source>
     <news>v3.0.0 (2025-03-14)
   - Always extract subtitles
 
