@@ -1,0 +1,123 @@
+# Kodi Media Center language file
+# Addon Name: RTR Play TV
+# Addon id: plugin.video.rtrplaytv
+# Addon Provider: Alexander Seiler
+msgid ""
+msgstr ""
+"Project-Id-Version: plugin.video.rtrplaytv\\n"
+"MIME-Version: 1.0\\n"
+"Content-Type: text/plain; charset=UTF-8\\n"
+"Content-Transfer-Encoding: 8bit\\n"
+"Language: rm\\n"
+
+msgctxt "#30000"
+msgid "Enable debugging"
+msgstr "Activar debugging"
+
+msgctxt "#30001"
+msgid "Enable show segments"
+msgstr "Activar segments da missiuns"
+
+msgctxt "#30002"
+msgid "Prefer HD quality"
+msgstr "Prender qualitad HD"
+
+msgctxt "#30003"
+msgid "Enable segments in topical playlists"
+msgstr "Activar segments en glistas tematicas"
+
+msgctxt "#30005"
+msgid "Manage favourite shows"
+msgstr "Administrar missiuns favuritas"
+
+msgctxt "#30010"
+msgid "General"
+msgstr "General"
+
+msgctxt "#30011"
+msgid "Favourites"
+msgstr "Favurits"
+
+msgctxt "#30012"
+msgid "Main menu"
+msgstr "Menu principal"
+
+msgctxt "#30050"
+msgid "All shows"
+msgstr "Tuttas missiuns"
+
+msgctxt "#30051"
+msgid "Favourite shows"
+msgstr "Missiuns favuritas"
+
+msgctxt "#30052"
+msgid "Newest favourite shows"
+msgstr "Novas missiuns favuritas"
+
+msgctxt "#30053"
+msgid "Recommendations"
+msgstr "Recumandaziuns"
+
+msgctxt "#30054"
+msgid "Newest videos (by topic)"
+msgstr "Novs videos (per tema)"
+
+msgctxt "#30055"
+msgid "Most clicked videos (by topic)"
+msgstr "Videos ils pli bler cliccads (per tema)"
+
+msgctxt "#30056"
+msgid "Soon offline"
+msgstr "Bainspert offline"
+
+msgctxt "#30057"
+msgid "Shows by date"
+msgstr "Missiuns per data"
+
+msgctxt "#30058"
+msgid "Topics"
+msgstr "Temas"
+
+msgctxt "#30060"
+msgid "Homepage"
+msgstr "Pagina principala"
+
+msgctxt "#30069"
+msgid "Choose your favourite shows"
+msgstr "Tschernir las missiuns favuritas"
+
+msgctxt "#30070"
+msgid "RTR.ch Live"
+msgstr "RTR.ch Live"
+
+msgctxt "#30071"
+msgid "Choose date"
+msgstr "Tschernir la data"
+
+msgctxt "#30072"
+msgid "Live TV"
+msgstr "Live TV"
+
+msgctxt "#30073"
+msgid ">> Next page"
+msgstr ">> Proxima pagina"
+
+msgctxt "#30074"
+msgid "RTR on YouTube"
+msgstr "RTR sin YouTube"
+
+msgctxt "#30085"
+msgid "Search"
+msgstr "Tschertgar"
+
+msgctxt "#30100"
+msgid "Failed to open URL."
+msgstr "Svilup fallì dad avrir l'URL"
+
+msgctxt "#30101"
+msgid "Sports Live"
+msgstr "Sport Live"
+
+msgctxt "#30102"
+msgid "Other Live Streams"
+msgstr "Auters Live Streams"
