@@ -1,15 +1,15 @@
-# RSI Play TV
+# RTR Play TV
 
-<img src="https://raw.githubusercontent.com/goggle/plugin.video.rsiplaytv/master/resources/icon.png" width="256">
+<img src="https://raw.githubusercontent.com/goggle/plugin.video.rtrplaytv/master/resources/icon.png" width="256">
 
-**RSI Play TV** (plugin.video.rsiplaytv) is a Kodi plugin to access the Italian part of the video library of the Swiss Radio and Television.
+**RTR Play TV** (plugin.video.rtrplaytv) is a Kodi plugin to access the Italian part of the video library of the Swiss Radio and Television.
 
 ## Goals of the plugin
-Get the [RSI Play TV media library](https://www.rsi.ch/play/tv) on your TV (or another device) via [Kodi](https://kodi.tv/). The plugin aims to be close to the original media library, so that the experience of consuming media through the browser or through Kodi should be similar.
+Get the [RTR Play TV media library](https://www.rtr.ch/play/tv) on your TV (or another device) via [Kodi](https://kodi.tv/). The plugin aims to be close to the original media library, so that the experience of consuming media through the browser or through Kodi should be similar.
 
 ## Features
  - [x] Overview over all the shows
- - [x] Manage a list of your favourite RSI shows and get a list of your recently aired favourite shows
+ - [x] Manage a list of your favourite RTR shows and get a list of your recently aired favourite shows
  - [x] Videos presented on homepage
  - [x] Topics
  - [x] Shows by date
@@ -17,11 +17,11 @@ Get the [RSI Play TV media library](https://www.rsi.ch/play/tv) on your TV (or a
  - [x] Choose between SD and HD quality
  - [x] Subtitle support
  - [x] Livestreams
- - [x] RSI on YouTube: Browse the official RSI channels on YouTube.
+ - [x] RTR on YouTube: Browse the official RTR channels on YouTube.
 
 ## Installation
  - The plugin is available in the official "Kodi Add-on repository". This is the recommended way to get the plugin.
- - You can download the newest release as a zip file from the [release section](https://github.com/goggle/plugin.video.rsiplaytv/releases) on github and manually install the plugin from the zip file. If you choose this method, make sure to have all the dependencies installed, especially
+ - You can download the newest release as a zip file from the [release section](https://github.com/goggle/plugin.video.rtrplaytv/releases) on github and manually install the plugin from the zip file. If you choose this method, make sure to have all the dependencies installed, especially
    - [script.module.srgssr](https://github.com/goggle/script.module.srgssr)
    - [script.module.youtube_channels](https://github.com/goggle/script.module.youtube_channels)
 
@@ -34,7 +34,7 @@ Please use [this](https://github.com/goggle/script.module.srgssr/issues) issue t
 
 ## Support this plugin
 How you can help improving this plugin:
- - For bugs and feature requests use the [issue tracker](https://github.com/goggle/plugin.video.rsiplaytv/issues) on the github page.
+ - For bugs and feature requests use the [issue tracker](https://github.com/goggle/plugin.video.rtrplaytv/issues) on the github page.
  - Feel free to submit a pull request. Please style your code according to [PEP 8](https://www.python.org/dev/peps/pep-0008/).
 
 If you like this plugin, consider to make a donation to the author:
@@ -46,9 +46,9 @@ If you like this plugin, consider to make a donation to the author:
 
 
 ## Screenshots
-![Category overview](https://raw.githubusercontent.com/goggle/plugin.video.rsiplaytv/master/resources/screenshot-01.png)
-![A list menu](https://raw.githubusercontent.com/goggle/plugin.video.rsiplaytv/master/resources/screenshot-02.png)
-![Episode information](https://raw.githubusercontent.com/goggle/plugin.video.rsiplaytv/master/resources/screenshot-03.png)
+![Category overview](https://raw.githubusercontent.com/goggle/plugin.video.rtrplaytv/master/resources/screenshot-01.png)
+![A list menu](https://raw.githubusercontent.com/goggle/plugin.video.rtrplaytv/master/resources/screenshot-02.png)
+![Episode information](https://raw.githubusercontent.com/goggle/plugin.video.rtrplaytv/master/resources/screenshot-03.png)
 
 ## Thanks
  * Thanks @nmielec for providing a french translation.

@@ -1,20 +1,20 @@
 # Copyright (C) 2018 Alexander Seiler
 #
 #
-# This file is part of plugin.video.rsiplaytv.
+# This file is part of plugin.video.rtrplaytv.
 #
-# plugin.video.rsiplaytv is free software: you can redistribute it and/or
+# plugin.video.rtrplaytv is free software: you can redistribute it and/or
 # modify it under the terms of the GNU General Public License as published by
-# the Free Software Foundation, either version 3 of the License, or
-# (at your option) any later version.
+# the Free Software Foundation, either vertron 3 of the License, or
+# (at your option) any later vertron.
 #
-# plugin.video.rsiplaytv is distributed in the hope that it will be useful,
+# plugin.video.rtrplaytv is distributed in the hope that it will be useful,
 # but WITHOUT ANY WARRANTY; without even the implied warranty of
 # MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
 # GNU General Public License for more details.
 #
 # You should have received a copy of the GNU General Public License
-# along with plugin.video.rsiplaytv.
+# along with plugin.video.rtrplaytv.
 # If not, see <http://www.gnu.org/licenses/>.
 
 import sys
@@ -28,19 +28,19 @@ import urllib.request\nimport json\nimport datetime\nimport xbmcgui\nimport xbmc
 import xbmcplugin
 import srgssr
 
-ADDON_ID = "plugin.video.rsiplaytv"
+ADDON_ID = "plugin.video.rtrplaytv"
 REAL_SETTINGS = xbmcaddon.Addon(id=ADDON_ID)
 ADDON_NAME = REAL_SETTINGS.getAddonInfo("name")
-ADDON_VERSION = REAL_SETTINGS.getAddonInfo("version")
+ADDON_VERTRON = REAL_SETTINGS.getAddonInfo("vertron")
 DEBUG = REAL_SETTINGS.getSettingBool("Enable_Debugging")
 CONTENT_TYPE = "videos"
 
 YOUTUBE_CHANNELS_FILENAME = "youtube_channels.json"
 
 
-class RSIPlayTV(srgssr.SRGSSR):
+class RTRPlayTV(srgssr.SRGSSR):
     def __init__(self):
-        super(RSIPlayTV, self).__init__(int(sys.argv[1]), bu="rsi", addon_id=ADDON_ID)
+        super(RTRPlayTV, self).__init__(int(sys.argv[1]), bu="rtr", addon_id=ADDON_ID)
 
 
 
@@ -55,7 +55,7 @@ class RSIPlayTV(srgssr.SRGSSR):
         # Case 1: Build the main root "Direct TV" page
         if sub_menu is None:
             # 1. Fetch available 24/7 livestreams
-            livestreams_url = "https://www.rsi.ch/play/v3/api/rsi/production/tv-livestreams"
+            livestreams_url = "https://www.rtr.ch/play/v3/api/rtr/production/tv-livestreams"
             try:
                 req = urllib.request.Request(livestreams_url, headers=headers)
                 with urllib.request.urlopen(req) as response:
@@ -69,7 +69,7 @@ class RSIPlayTV(srgssr.SRGSSR):
                 return
 
             # 2. Fetch program guide for EPG data (enriched fallback)
-            guide_url = "https://www.rsi.ch/play/v3/api/rsi/production/tv-program-guide"
+            guide_url = "https://www.rtr.ch/play/v3/api/rtr/production/tv-program-guide"
             guide_by_channel = {}
             try:
                 req = urllib.request.Request(guide_url, headers=headers)
@@ -138,7 +138,7 @@ class RSIPlayTV(srgssr.SRGSSR):
 
             # Fetch scheduled event livestreams with caching
             scheduled_url = (
-                "https://il.srgssr.ch/integrationlayer/2.0/rsi/mediaList/video/"
+                "https://il.srgssr.ch/integrationlayer/2.0/rtr/mediaList/video/"
                 "scheduledLivestreams?vector=portalplay&pageSize=100"
             )
             scheduled_events = []
@@ -255,7 +255,7 @@ class RSIPlayTV(srgssr.SRGSSR):
     if DEBUG:
         if level == xbmc.LOGERROR:
             msg += " ," + traceback.format_exc()
-    xbmc.log(ADDON_ID + "-" + ADDON_VERSION + "-" + msg, level)
+    xbmc.log(ADDON_ID + "-" + ADDON_VERTRON + "-" + msg, level)
 
 
 def get_params():
@@ -302,52 +302,52 @@ def run():
             "Topics",
             "Shows_By_Date",
             "Search",
-            "RSI_YouTube",
+            "RTR_YouTube",
         ]
-        RSIPlayTV().menu_builder.build_main_menu(identifiers)
+        RTRPlayTV().menu_builder.build_main_menu(identifiers)
     elif mode == 10:
-        RSIPlayTV().menu_builder.build_all_shows_menu()
+        RTRPlayTV().menu_builder.build_all_shows_menu()
     elif mode == 11:
-        RSIPlayTV().menu_builder.build_favourite_shows_menu()
+        RTRPlayTV().menu_builder.build_favourite_shows_menu()
     elif mode == 12:
-        RSIPlayTV().menu_builder.build_newest_favourite_menu(page=page)
+        RTRPlayTV().menu_builder.build_newest_favourite_menu(page=page)
     elif mode == 13:
-        RSIPlayTV().menu_builder.build_topics_menu()
+        RTRPlayTV().menu_builder.build_topics_menu()
     elif mode == 17:
-        RSIPlayTV().menu_builder.build_dates_overview_menu()
+        RTRPlayTV().menu_builder.build_dates_overview_menu()
     elif mode == 19:
-        RSIPlayTV().manage_favourite_shows()
+        RTRPlayTV().manage_favourite_shows()
     elif mode == 21:
-        RSIPlayTV().menu_builder.build_episode_menu(name)
+        RTRPlayTV().menu_builder.build_episode_menu(name)
     elif mode == 24:
-        RSIPlayTV().menu_builder.build_date_menu(name)
+        RTRPlayTV().menu_builder.build_date_menu(name)
     elif mode == 60:
-        RSIPlayTV().menu_builder.build_specific_date_menu(name)
+        RTRPlayTV().menu_builder.build_specific_date_menu(name)
     elif mode == 25:
-        RSIPlayTV().menu_builder.pick_date()
+        RTRPlayTV().menu_builder.pick_date()
     elif mode == 27:
-        RSIPlayTV().menu_builder.build_search_menu()
+        RTRPlayTV().menu_builder.build_search_menu()
     elif mode == 28:
-        RSIPlayTV().menu_builder.build_search_media_menu(
+        RTRPlayTV().menu_builder.build_search_media_menu(
             mode=mode, name=name, page=page, page_hash=page_hash
         )
     elif mode == 70:
-        RSIPlayTV().menu_builder.build_recent_search_menu()
+        RTRPlayTV().menu_builder.build_recent_search_menu()
     elif mode == 30:
-        RSIPlayTV().youtube_builder.build_youtube_channel_overview_menu(33)
+        RTRPlayTV().youtube_builder.build_youtube_channel_overview_menu(33)
     elif mode == 33:
-        RSIPlayTV().youtube_builder.build_youtube_channel_menu(
+        RTRPlayTV().youtube_builder.build_youtube_channel_menu(
             name, mode, page=page, page_token=page_hash
         )
     elif mode == 50:
-        RSIPlayTV().player.play_video(name)
+        RTRPlayTV().player.play_video(name)
     elif mode == 100:
-        RSIPlayTV().menu_builder.build_menu_by_urn(name)
+        RTRPlayTV().menu_builder.build_menu_by_urn(name)
     elif mode == 200:
-        RSIPlayTV().menu_builder.build_homepage_menu()
+        RTRPlayTV().menu_builder.build_homepage_menu()
     elif mode == 90:
-        RSIPlayTV().build_livetv_menu(name)\n    elif mode == 1000:
-        RSIPlayTV().menu_builder.build_menu_apiv3(name, mode, page, page_hash)
+        RTRPlayTV().build_livetv_menu(name)\n    elif mode == 1000:
+        RTRPlayTV().menu_builder.build_menu_apiv3(name, mode, page, page_hash)
 
     xbmcplugin.setContent(int(sys.argv[1]), CONTENT_TYPE)
     xbmcplugin.addSortMethod(int(sys.argv[1]), xbmcplugin.SORT_METHOD_UNSORTED)

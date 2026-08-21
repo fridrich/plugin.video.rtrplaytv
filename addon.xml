@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<addon id="plugin.video.rsiplaytv" name="RSI Play TV" version="3.0.0" provider-name="Alexander Seiler">
+<addon id="plugin.video.rtrplaytv" name="RTR Play TV" version="3.0.0" provider-name="Alexander Seiler">
   <requires>
     <import addon="xbmc.python" version="3.0.0"/>
     <import addon="script.module.srgssr" version="3.0.0"/>
@@ -9,14 +9,14 @@
     <provides>video</provides>
   </extension>
   <extension point="xbmc.addon.metadata">
-    <summary lang="fr_FR">RSI Play vidéothèque</summary>
-    <summary lang="en_GB">RSI Play television video library</summary>
-    <summary lang="de_DE">RSI Play Videobibliothek</summary>
-    <summary lang="it_IT">Videoteca RSI Play</summary>
-    <description lang="fr_FR">Avec RSI Play TV vous pouvez regarder les vidéos de la vidéothèque de la Radio télévision suisse (RSI).</description>
-    <description lang="en_GB">RSI Play TV allows you to watch the content from the video library of Swiss Radio and Television (RSI).</description>
-    <description lang="de_DE">Mit RSI Play TV können Sie den Inhalt der RSI Play Videobibliothek des Schweizer Fernsehens anschauen.</description>
-    <description lang="it_IT">RSI Play TV ti permette di accedere alla videoteca della Radio e della Televisione Svizzera.</description>
+    <summary lang="fr_FR">RTR Play vidéothèque</summary>
+    <summary lang="en_GB">RTR Play television video library</summary>
+    <summary lang="de_DE">RTR Play Videobibliothek</summary>
+    <summary lang="it_IT">Videoteca RTR Play</summary>
+    <description lang="fr_FR">Avec RTR Play TV vous pouvez regarder les vidéos de la vidéothèque de la Radio télévision suisse (RTR).</description>
+    <description lang="en_GB">RTR Play TV allows you to watch the content from the video library of Swiss Radio and Television (RTR).</description>
+    <description lang="de_DE">Mit RTR Play TV können Sie den Inhalt der RTR Play Videobibliothek des Schweizer Fernsehens anschauen.</description>
+    <description lang="it_IT">RTR Play TV ti permette di accedere alla videoteca della Radio e della Televisione Svizzera.</description>
     <disclaimer lang="fr_FR">Certains contenus sont géo-bloqués et disponibles uniquement en Suisse.</disclaimer>
     <disclaimer lang="en_GB">Some content is geo-blocked and only available in Switzerland.</disclaimer>
     <disclaimer lang="de_DE">Einige Inhalte sind nur in der Schweiz verfügbar.</disclaimer>
@@ -24,9 +24,9 @@
     <language>it</language>
     <platform>all</platform>
     <license>GPL-3.0-or-later</license>
-    <forum>https://github.com/goggle/plugin.video.rsiplaytv/discussions</forum>
-    <website>https://www.rsi.ch/play/tv</website>
-    <source>https://github.com/goggle/plugin.video.rsiplaytv</source>
+    <forum>https://github.com/goggle/plugin.video.rtrplaytv/discussions</forum>
+    <website>https://www.rtr.ch/play/tv</website>
+    <source>https://github.com/goggle/plugin.video.rtrplaytv</source>
     <news>v3.0.0 (2025-03-14)
   - Always extract subtitles
 
