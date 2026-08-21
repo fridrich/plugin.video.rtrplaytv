@@ -1,0 +1,28 @@
+{
+    "channels": [
+        {
+            "name": "Radiotelevisione svizzera (RTR)",
+            "channel": "UC2AH2KxP-0Afk0bc6XehWqA"
+        },
+        {
+            "name": "RTR News",
+            "channel": "UC6UUxoC7DGUUlUHcJvulsfQ"
+        },
+        {
+            "name": "RTR Sport",
+            "channel": "UC6S8pesV-uN9lRCTNLssZOg"
+        },
+        {
+            "name": "RTR Musica",
+            "channel": "UC-GHW-NrOPjbqLzL73UWWug"
+        },
+        {
+            "name": "RTR Edu",
+            "channel": "UCvB-T0ZxVz32jO9vRZvYSXA"
+        },
+        {
+            "name": "tvsvizzera",
+            "channel": "UCU4LZe3FBXoAdTtpOIWR48Q"
+        }
+    ]
+}
